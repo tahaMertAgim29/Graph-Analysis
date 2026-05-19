@@ -19,9 +19,9 @@ This is a graph analysis program using Python's IGraph Library
 # Resources
 
 > [!TIP]
-> You can benefit this resource to learn igraph the website below.
+> You can benefit this resource to learn igraph the website below. Click the Google Button
 
-`Website:` https://python.igraph.org/en/stable/tutorial.html#starting-igraph
+[![Google](https://img.shields.io/badge/Google%20-%234285F4?style=for-the-badge&logo=google&logoColor=green)](https://python.igraph.org/en/stable/tutorial.html#starting-igraph)
 
 # Technologies, Libraries and Languages
 
