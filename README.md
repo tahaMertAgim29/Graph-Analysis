@@ -7,6 +7,7 @@ This is a graph analysis program using Python's IGraph Library
 - Creating Graph
 - Graph Visualizing
 - Graph Analyzing
+- Community Detection Processing and Community Visualization
 - Setting Attributes to Graph Components (Vertices and Edges)
 
 # Prerequisities
